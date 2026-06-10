@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NightlyTrainingDataProposal",
+  "type": "object",
+  "required": ["manifest", "productCandidates", "taxonomySuggestions", "recommendationGraphUpdates"],
+  "properties": {
+    "manifest": {
+      "type": "object",
+      "required": ["version", "repository", "generatedAt"],
+      "properties": {
+        "version": { "const": 2 },
+        "repository": { "const": "joininfinite-training-data" },
+        "generatedAt": { "type": "string", "format": "date-time" },
+        "sourceCommit": { "type": "string" },
+        "runId": { "type": "string" }
+      }
+    },
+    "productCandidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["candidate", "confidence", "evidence", "status"],
+        "properties": {
+          "candidate": { "type": "string" },
+          "confidence": { "type": "number", "minimum": 0, "maximum": 0.99 },
+          "sourceAsin": { "type": "string" },
+          "evidence": {
+            "type": "object",
+            "required": [
+              "unknown_product_sightings",
+              "helpful_votes",
+              "not_helpful_votes"
+            ],
+            "properties": {
+              "unknown_product_sightings": { "type": "integer", "minimum": 0 },
+              "helpful_votes": { "type": "integer", "minimum": 0 },
+              "not_helpful_votes": { "type": "integer", "minimum": 0 },
+              "metadata_confidence": { "type": "number" },
+              "catalog_match_confidence": { "type": "number" }
+            }
+          },
+          "status": { "enum": ["proposed", "approved", "rejected"] }
+        }
+      }
+    },
+    "taxonomySuggestions": { "type": "array" },
+    "recommendationGraphUpdates": { "type": "array" }
+  }
+}
