@@ -1,0 +1,99 @@
+{
+  "generatedAt": "2026-06-10T20:57:23.278Z",
+  "health": {
+    "available": true,
+    "baseUrl": "http://127.0.0.1:1234",
+    "model": "google/gemma-4-12b",
+    "models": [
+      "google/gemma-4-12b",
+      "text-embedding-nomic-embed-text-v1.5"
+    ]
+  },
+  "enrichment": {
+    "category": "headphones",
+    "subcategory": "gaming",
+    "strengths": [
+      "Likely fit for headphones shoppers."
+    ],
+    "weaknesses": [
+      "Needs human review before catalog promotion."
+    ],
+    "keywords": [
+      "turtle",
+      "beach",
+      "stealth",
+      "600",
+      "gen",
+      "wireless",
+      "gaming",
+      "headset"
+    ],
+    "confidence": 0.62,
+    "source": "rules",
+    "rationale": "Auto-generated from low-confidence catalog match (40%). Category guess: headphones. Detected subcategory: gaming."
+  },
+  "taxonomy": {
+    "category": "headphones",
+    "subcategory": "gaming_headsets",
+    "platforms": [],
+    "useCases": [
+      "gaming"
+    ],
+    "tags": [
+      "gaming",
+      "microphone"
+    ],
+    "confidence": 0.72,
+    "source": "rules",
+    "rationale": "Rule-based taxonomy classification for Turtle Beach Stealth 600 Gen 3."
+  },
+  "explanation": {
+    "explanation": "SteelSeries Arctis 7 is a stronger alternative to Turtle Beach Stealth 600 Gen 3 based on Infinite's catalog scoring.",
+    "source": "rules"
+  },
+  "proposalsPath": "C:\\Users\\messa\\Infinite\\training-data\\proposals\\ai-proposals-2026-06-10.json",
+  "reddit": {
+    "summary": "Users are seeking recommendations for wireless gaming headsets under $100, specifically comparing the SteelSeries Arctis 600 (referred to as Stealth 600) against HyperX models with a primary focus on microphone quality for voice chat.",
+    "recurringComplaints": [
+      "Degradation of microphone quality over time",
+      "Tinny audio performance on specific budget models"
+    ],
+    "commonQuestions": [
+      "Comparison between Stealth 600 and HyperX Cloud",
+      "Recommendations for high-quality microphones in the sub-$100 price bracket"
+    ],
+    "draftResponses": [
+      "The HyperX Cloud is generally considered a more durable alternative if you are concerned about microphone degradation over time.",
+      "If your primary goal is Discord communication, you might want to prioritize a headset with a dedicated boom mic to avoid the 'tinny' sound issues reported on some wireless models."
+    ],
+    "source": "llm",
+    "requiresHumanReview": true
+  },
+  "gaps": {
+    "missingCategories": [
+      {
+        "label": "gaming_headsets",
+        "rationale": "The product is a specific gaming headset; the broad 'headphones' category may lack the granularity needed to distinguish between general audio and gaming-specific hardware.",
+        "confidence": 0.85
+      }
+    ],
+    "missingProducts": [
+      {
+        "title": "Turtle Beach Stealth 600 Gen 3 Wireless Gaming Headset",
+        "asin": "B0EXP00051",
+        "categoryGuess": "headphones",
+        "sightings": 4
+      }
+    ],
+    "taxonomySuggestions": [
+      {
+        "category": "electronics",
+        "subcategory": "gaming_audio",
+        "rationale": "Adding a specific gaming audio sub-category would improve matching accuracy for brands like Turtle Beach and HyperX.",
+        "confidence": 0.9
+      }
+    ],
+    "source": "llm"
+  },
+  "advisoryOnly": true
+}

@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-06-10T21:02:59.833Z",
+  "proposals": [
+    {
+      "sourceAsin": "B0EXP00051",
+      "sourceTitle": "Turtle Beach Stealth 600 Gen 3 Wireless Gaming Headset",
+      "category": "headphones",
+      "subcategory": "gaming_headsets",
+      "strengths": [
+        "Likely fit for headphones shoppers."
+      ],
+      "weaknesses": [
+        "Needs human review before catalog promotion."
+      ],
+      "tags": [
+        "gaming",
+        "microphone"
+      ],
+      "keywords": [
+        "turtle",
+        "beach",
+        "stealth",
+        "600",
+        "gen",
+        "wireless",
+        "gaming",
+        "headset"
+      ],
+      "confidence": 0.62,
+      "rationale": "Auto-generated from low-confidence catalog match (40%). Category guess: headphones. Detected subcategory: gaming. Rule-based taxonomy classification for Turtle Beach Stealth 600 Gen 3 Wireless Gaming Headset.",
+      "source": "rules",
+      "requiresHumanApproval": true
+    },
+    {
+      "sourceAsin": "B0UNKNOWNMON1",
+      "sourceTitle": "KOORUI 27 Inch 1440p 170Hz Gaming Monitor",
+      "category": "monitors",
+      "subcategory": "gaming",
+      "strengths": [
+        "Likely fit for monitors shoppers."
+      ],
+      "weaknesses": [
+        "Needs human review before catalog promotion."
+      ],
+      "tags": [],
+      "keywords": [
+        "koorui",
+        "inch",
+        "1440p",
+        "170hz",
+        "gaming",
+        "monitor"
+      ],
+      "confidence": 0.62,
+      "rationale": "Auto-generated from low-confidence catalog match (40%). Category guess: monitors. Rule-based taxonomy classification for KOORUI 27 Inch 1440p 170Hz Gaming Monitor.",
+      "source": "rules",
+      "requiresHumanApproval": true
+    }
+  ],
+  "advisoryOnly": true
+}
